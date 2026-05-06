@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Sahil More | Future Software Engineer</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-card {
+            background: rgba(18, 33, 49, 0.7);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(133, 147, 151, 0.2);
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .glass-card:hover {
+            border-color: rgba(34, 211, 238, 0.5);
+            box-shadow: 0 0 20px rgba(34, 211, 238, 0.15);
+            transform: translateY(-4px);
+        }
+        .glow-cyan {
+            box-shadow: 0 0 20px rgba(34, 211, 238, 0.15);
+        }
+        .timeline-line {
+            background: linear-gradient(to bottom, #22d3ee 0%, #0566d9 50%, #730bc1 100%);
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "primary-container": "#22d3ee",
+                      "inverse-on-surface": "#233143",
+                      "outline-variant": "#3c494c",
+                      "on-secondary-container": "#e6ecff",
+                      "on-secondary": "#002e6a",
+                      "surface-dim": "#051424",
+                      "surface-container-high": "#1c2b3c",
+                      "on-background": "#d4e4fa",
+                      "on-primary-fixed-variant": "#004e5a",
+                      "on-tertiary": "#490080",
+                      "tertiary": "#ecd3ff",
+                      "inverse-primary": "#006877",
+                      "error": "#ffb4ab",
+                      "surface-container-highest": "#273647",
+                      "on-tertiary-fixed": "#2c0051",
+                      "on-secondary-fixed-variant": "#004395",
+                      "surface-bright": "#2c3a4c",
+                      "surface-tint": "#2fd9f4",
+                      "on-primary": "#00363e",
+                      "on-primary-container": "#005763",
+                      "inverse-surface": "#d4e4fa",
+                      "surface": "#051424",
+                      "on-error": "#690005",
+                      "secondary-fixed": "#d8e2ff",
+                      "on-error-container": "#ffdad6",
+                      "tertiary-fixed-dim": "#ddb7ff",
+                      "surface-container": "#122131",
+                      "primary-fixed": "#a2eeff",
+                      "primary": "#8aebff",
+                      "on-primary-fixed": "#001f25",
+                      "tertiary-container": "#d9b0ff",
+                      "surface-container-low": "#0d1c2d",
+                      "on-secondary-fixed": "#001a42",
+                      "error-container": "#93000a",
+                      "surface-container-lowest": "#010f1f",
+                      "outline": "#859397",
+                      "secondary": "#adc6ff",
+                      "on-tertiary-container": "#730bc1",
+                      "background": "#051424",
+                      "primary-fixed-dim": "#2fd9f4",
+                      "secondary-container": "#0566d9",
+                      "secondary-fixed-dim": "#adc6ff",
+                      "tertiary-fixed": "#f0dbff",
+                      "surface-variant": "#273647",
+                      "on-tertiary-fixed-variant": "#6900b3",
+                      "on-surface": "#d4e4fa",
+                      "on-surface-variant": "#bbc9cd"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {
+                      "gutter": "24px",
+                      "container-max": "1200px",
+                      "margin-page": "80px",
+                      "unit": "4px"
+              },
+              "fontFamily": {
+                      "label-caps": ["Space Grotesk"],
+                      "code": ["Inter"],
+                      "h1": ["Space Grotesk"],
+                      "h3": ["Space Grotesk"],
+                      "h2": ["Space Grotesk"],
+                      "body-lg": ["Inter"],
+                      "body-md": ["Inter"]
+              },
+              "fontSize": {
+                      "label-caps": ["12px", {"lineHeight": "1.0", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                      "code": ["14px", {"lineHeight": "1.5", "fontWeight": "500"}],
+                      "h1": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                      "h3": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                      "h2": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                      "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                      "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}]
+              }
+            },
+          },
+        }
+      </script>
+</head>
+<body class="bg-surface text-on-surface selection:bg-primary-container selection:text-on-primary-container">
+<!-- Header Navigation -->
+<header class="fixed top-0 left-0 w-full z-50 bg-surface/80 backdrop-blur-xl border-b border-outline-variant/30 shadow-[0_8px_32px_0_rgba(0,0,0,0.36)]">
+<nav class="flex justify-between items-center px-gutter py-4 max-w-container-max mx-auto">
+<div class="font-h3 text-h3 font-bold tracking-tighter text-primary dark:text-primary">SAHIL MORE</div>
+<div class="hidden md:flex gap-8 items-center">
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-on-surface transition-colors duration-300" href="#experience">Experience</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-on-surface transition-colors duration-300" href="#skills">Skills</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-on-surface transition-colors duration-300" href="#projects">Projects</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-on-surface transition-colors duration-300" href="#goals">Goals</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-on-surface transition-colors duration-300" href="#contact">Contact</a>
+<button class="bg-primary-container text-on-primary-container px-6 py-2 rounded-full font-label-caps text-label-caps hover:scale-105 transition-all">Resume</button>
+</div>
+</nav>
+</header>
+<main>
+<!-- Hero Section -->
+<section class="relative min-h-screen flex items-center pt-24 overflow-hidden">
+<div class="absolute inset-0 z-0">
+<div class="absolute top-1/4 -left-20 w-96 h-96 bg-primary/10 rounded-full blur-[120px]"></div>
+<div class="absolute bottom-1/4 -right-20 w-96 h-96 bg-tertiary-container/10 rounded-full blur-[120px]"></div>
+</div>
+<div class="container max-w-container-max mx-auto px-gutter grid grid-cols-1 md:grid-cols-12 gap-12 relative z-10">
+<div class="md:col-span-8 flex flex-col justify-center">
+<span class="font-label-caps text-label-caps text-primary tracking-widest mb-4">ENGINEERING THE FUTURE</span>
+<h1 class="font-h1 text-h1 mb-6 text-white leading-tight">
+                        Sahil More | B.Tech <span class="text-primary-container">Computer Engineering</span> Student
+                    </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-10 max-w-2xl">
+                        A passionate 1st-year engineer building the foundations of next-gen software. Focused on mastering the art of coding, exploring AI frontiers, and turning complex problems into elegant digital solutions.
+                    </p>
+<div class="flex flex-wrap gap-4">
+<a class="bg-primary-container text-on-primary-container px-8 py-4 rounded-lg font-label-caps text-label-caps flex items-center gap-2 hover:scale-105 transition-all shadow-[0_0_20px_rgba(34,211,238,0.3)]" href="#projects">
+                            VIEW PROJECTS <span class="material-symbols-outlined">arrow_forward</span>
+</a>
+<a class="border border-outline px-8 py-4 rounded-lg font-label-caps text-label-caps hover:bg-surface-variant transition-all" href="#contact">
+                            GET IN TOUCH
+                        </a>
+</div>
+</div>
+<div class="md:col-span-4 hidden md:flex items-center justify-center">
+<div class="relative w-full aspect-square glass-card rounded-full flex items-center justify-center p-8 border-2 border-primary/20">
+<img alt="Futuristic HUD Interface" class="w-full h-full object-cover rounded-full opacity-60" data-alt="A futuristic, glowing holographic head-up display HUD interface with circular data visualizers and abstract geometric patterns. The aesthetic is deep obsidian black with neon cyan and electric purple light effects. Soft lens flares and light particles drift across the tech-heavy composition." src="Myphoto.jpeg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface to-transparent rounded-full opacity-40"></div>
+</div>
+</div>
+</div>
+</section>
+<!-- About Section -->
+<section class="py-32 bg-surface-container-lowest" id="experience">
+<div class="container max-w-container-max mx-auto px-gutter">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+<div class="glass-card p-1 rounded-xl">
+<img alt="Engineering Lab" class="rounded-lg w-full h-[500px] object-cover" data-alt="A modern engineering workspace with multiple monitors displaying lines of code and technical blueprints. Dimly lit with accent lighting in deep blue and purple tones. The environment feels high-tech and professional, suggesting a focused atmosphere for innovation and complex problem-solving." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBdklLPkH2EsPM9xOro1FqIMqCuJbo6lG3-p0Ox7V5g5cxdK7atIDCn5HWi-NtqEOJ3v9qLLjuIrdO_R_0GCKyae_xr0aJwbwJ48pCtzwwM9Hv00HsPFlki7TluGL5bdqTt_caXPhsNm1coOjoELfYNm0gcPmvD3zYgIXEp2GBsKhHAliOoLbIYNCSHP0L1z26V1tPnfSGcYsMfwjxExBxHj0BUGx-ntNr-wxvftmNXMoekYQX1xb7lV7SDEolgEMghR9xLoNMC6Q4"/>
+</div>
+<div>
+<h2 class="font-h2 text-h2 mb-8">Engineering Journey</h2>
+<div class="space-y-6">
+<p class="font-body-md text-body-md text-on-surface-variant">
+                                My journey into the world of engineering began with a curiosity for how things work under the hood. As a 1st-year B.Tech student, I've dived headfirst into the core principles of computer science, finding beauty in logic and efficiency.
+                            </p>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                                From writing my first "Hello World" in C to exploring the vast possibilities of AI and modern web development, every day is a step toward becoming a holistic software engineer. I believe in continuous learning and the power of technology to solve real-world problems.
+                            </p>
+<div class="flex gap-4 mt-8">
+<div class="glass-card px-4 py-2 rounded-lg text-primary font-label-caps text-label-caps">AI ENTHUSIAST</div>
+<div class="glass-card px-4 py-2 rounded-lg text-secondary font-label-caps text-label-caps">WEB DEV</div>
+<div class="glass-card px-4 py-2 rounded-lg text-tertiary font-label-caps text-label-caps">INNOVATOR</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Skills Bento Grid -->
+<section class="py-32" id="skills">
+<div class="container max-w-container-max mx-auto px-gutter">
+<div class="text-center mb-16">
+<h2 class="font-h2 text-h2 mb-4">Technical Arsenal</h2>
+<p class="text-on-surface-variant font-body-md">The tools and languages I'm mastering to build the future.</p>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+<!-- Skill Card -->
+<div class="glass-card p-8 rounded-xl text-center group">
+<span class="material-symbols-outlined text-4xl text-primary mb-4 group-hover:scale-110 transition-transform">code</span>
+<h3 class="font-h3 text-h3 text-xl mb-1">C / C++</h3>
+<p class="font-label-caps text-label-caps text-on-surface-variant">Core Logic</p>
+</div>
+<div class="glass-card p-8 rounded-xl text-center group">
+<span class="material-symbols-outlined text-4xl text-secondary mb-4 group-hover:scale-110 transition-transform">terminal</span>
+<h3 class="font-h3 text-h3 text-xl mb-1">Python</h3>
+<p class="font-label-caps text-label-caps text-on-surface-variant">AI &amp; Scripts</p>
+</div>
+<div class="glass-card p-8 rounded-xl text-center group">
+<span class="material-symbols-outlined text-4xl text-primary-container mb-4 group-hover:scale-110 transition-transform">javascript</span>
+<h3 class="font-h3 text-h3 text-xl mb-1">HTML/JS</h3>
+<p class="font-label-caps text-label-caps text-on-surface-variant">Modern Web</p>
+</div>
+<div class="glass-card p-8 rounded-xl text-center group">
+<span class="material-symbols-outlined text-4xl text-tertiary-container mb-4 group-hover:scale-110 transition-transform">database</span>
+<h3 class="font-h3 text-h3 text-xl mb-1">Database</h3>
+<p class="font-label-caps text-label-caps text-on-surface-variant">SQL Basics</p>
+</div>
+<div class="glass-card p-8 rounded-xl text-center group">
+<span class="material-symbols-outlined text-4xl text-secondary mb-4 group-hover:scale-110 transition-transform">account_tree</span>
+<h3 class="font-h3 text-h3 text-xl mb-1">DS &amp; Algo</h3>
+<p class="font-label-caps text-label-caps text-on-surface-variant">Learning Phase</p>
+</div>
+<div class="glass-card p-8 rounded-xl text-center group">
+<span class="material-symbols-outlined text-4xl text-primary mb-4 group-hover:scale-110 transition-transform">hub</span>
+<h3 class="font-h3 text-h3 text-xl mb-1">Git</h3>
+<p class="font-label-caps text-label-caps text-on-surface-variant">Version Control</p>
+</div>
+<div class="glass-card p-8 rounded-xl text-center group">
+<span class="material-symbols-outlined text-4xl text-tertiary mb-4 group-hover:scale-110 transition-transform">memory</span>
+<h3 class="font-h3 text-h3 text-xl mb-1">Arduino</h3>
+<p class="font-label-caps text-label-caps text-on-surface-variant">Embedded Systems</p>
+</div>
+<div class="glass-card p-8 rounded-xl text-center group">
+<span class="material-symbols-outlined text-4xl text-primary-container mb-4 group-hover:scale-110 transition-transform">Baby</span>
+<h3 class="font-h3 text-h3 text-xl mb-1">Java</h3>
+<p class="font-label-caps text-label-caps text-on-surface-variant">Application Dev</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Education Timeline -->
+<section class="py-32 bg-surface-container-low overflow-hidden">
+<div class="container max-w-container-max mx-auto px-gutter">
+<h2 class="font-h2 text-h2 mb-16 text-center">Academic Path</h2>
+<div class="relative">
+<div class="absolute left-1/2 -translate-x-1/2 w-0.5 h-full timeline-line hidden md:block"></div>
+<div class="space-y-16">
+<!-- Education Item 1 -->
+<div class="relative grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+<div class="md:text-right">
+<h3 class="font-h3 text-h3 text-2xl text-primary mb-2">B.Tech in Computer Engineering</h3>
+<p class="font-body-md text-on-surface mb-2">University Name • 2024 - Present</p>
+<p class="font-body-md text-on-surface-variant">Focusing on core CS fundamentals, Mathematics, and hands-on engineering labs.</p>
+</div>
+<div class="hidden md:block relative">
+<div class="w-4 h-4 rounded-full bg-primary absolute -left-[9px] top-1/2 -translate-y-1/2 shadow-[0_0_10px_#22d3ee]"></div>
+</div>
+</div>
+<!-- Education Item 2 -->
+<div class="relative grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+<div class="md:order-last">
+<h3 class="font-h3 text-h3 text-2xl text-secondary mb-2">Secondary School Certificate</h3>
+<p class="font-body-md text-on-surface mb-2">School Name • 2022 - 2024</p>
+<p class="font-body-md text-on-surface-variant">Completed with excellence in Science and Mathematics, laying the groundwork for engineering.</p>
+</div>
+<div class="hidden md:block relative text-right">
+<div class="w-4 h-4 rounded-full bg-secondary absolute -right-[9px] top-1/2 -translate-y-1/2 shadow-[0_0_10px_#adc6ff]"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Projects Grid -->
+<section class="py-32" id="projects">
+<div class="container max-w-container-max mx-auto px-gutter">
+<div class="flex justify-between items-end mb-16">
+<div>
+<h2 class="font-h2 text-h2 mb-2">Featured Projects</h2>
+<p class="text-on-surface-variant font-body-md">Turning concepts into functional code.</p>
+</div>
+<a class="font-label-caps text-label-caps text-primary border-b border-primary pb-1" href="#">VIEW ALL REPOS</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<!-- Project 1 -->
+<div class="glass-card overflow-hidden group">
+<div class="h-64 overflow-hidden">
+<img alt="Portfolio Project" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="A sleek, dark-themed website interface being displayed on a high-resolution laptop screen. The screen shows abstract glassmorphic elements and glowing text highlights in cyan and purple. The room is dark, emphasizing the light radiating from the screen and creating a professional web development atmosphere." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD-3tvzRz0RM7Ekk66Olyxamw88WV3fUBOLYYscCNAJM3qxpyu9ZZfOD9ynNsHDbxEGOYg410bHMOwqhz2VrjNDBJJ7bz-F-Jl00DQ-U6Dhw-QQohlUcBy-bZIe2V2DAVEMDKinZWMlYQIdgSIRgmBA-U6Fpt7oMV1eb7lj1NTRvNL3l2ok58ZI9RRbJ4fLQP1HAJEqx_bwZaeq6AMQlxtKq6z6AbNS4XQYiCOPuiGC63msXnvA-VM4jAEtGMoe1bY3mdoo7BBRQF0"/>
+</div>
+<div class="p-8">
+<div class="flex gap-2 mb-4">
+<span class="bg-primary/10 text-primary text-[10px] px-2 py-1 rounded font-bold uppercase tracking-wider">Web Design</span>
+<span class="bg-secondary/10 text-secondary text-[10px] px-2 py-1 rounded font-bold uppercase tracking-wider">Tailwind CSS</span>
+</div>
+<h3 class="font-h3 text-h3 text-2xl mb-4">Glassmorphic Portfolio</h3>
+<p class="font-body-md text-on-surface-variant mb-6">A premium portfolio website using Tailwind CSS and glassmorphism principles to showcase academic and project work.</p>
+<a class="font-label-caps text-label-caps text-primary flex items-center gap-2 group-hover:gap-4 transition-all" href="#">
+                                VIEW CASE STUDY <span class="material-symbols-outlined">north_east</span>
+</a>
+</div>
+</div>
+<!-- Project 2 -->
+<div class="glass-card overflow-hidden group">
+<div class="h-64 overflow-hidden">
+<img alt="IoT Project" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="A close-up shot of an Arduino micro-controller board with glowing LEDs and various jumper wires connected to sensors on a breadboard. The scene is illuminated with a moody, high-tech purple light, showcasing the intricate circuitry and the hands-on engineering aspect of hardware innovation." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAtgj3ByVYwQ2JKSk9K1EtmXXyIqKYQSwSVeO03N_O_NPS7sFG1B97sCJiWG6El8-aV5MSu9W099nhdOoJks1xe5J96IKJGzK9FwutON_bjMeIbn79vcYP5W3XP-au7pljAeixSz67Ic6fGJTo6hlB__puoF7uM3oQRfar7oGQjKNSsptJMrIxU-MTrMWqwim-jGX12CjJvyKw00IXiFXxsGqWixNTz3u6Er2IrTdH4bb7vAQaR-unel6QyUSnnc9vd_FFR2Viqd5Q"/>
+</div>
+<div class="p-8">
+<div class="flex gap-2 mb-4">
+<span class="bg-tertiary/10 text-tertiary text-[10px] px-2 py-1 rounded font-bold uppercase tracking-wider">IoT</span>
+<span class="bg-primary-container/10 text-primary-container text-[10px] px-2 py-1 rounded font-bold uppercase tracking-wider">Arduino</span>
+</div>
+<h3 class="font-h3 text-h3 text-2xl mb-4">Smart Environment Monitor</h3>
+<p class="font-body-md text-on-surface-variant mb-6">Built an IoT device to track temperature and humidity using Arduino and ESP8266, visualizing data on a real-time dashboard.</p>
+<a class="font-label-caps text-label-caps text-primary flex items-center gap-2 group-hover:gap-4 transition-all" href="#">
+                                VIEW CASE STUDY <span class="material-symbols-outlined">north_east</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Goals Section -->
+<section class="py-32 bg-surface-container-highest relative overflow-hidden" id="goals">
+<div class="absolute inset-0 opacity-10">
+<div class="absolute inset-0" style="background-image: radial-gradient(#22d3ee 0.5px, transparent 0.5px); background-size: 24px 24px;"></div>
+</div>
+<div class="container max-w-container-max mx-auto px-gutter relative z-10">
+<h2 class="font-h2 text-h2 mb-16 text-center">Vision for the Future</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="glass-card p-10 rounded-2xl border-t-2 border-primary">
+<span class="material-symbols-outlined text-5xl text-primary mb-6">rocket_launch</span>
+<h3 class="font-h3 text-h3 text-2xl mb-4">Software Architect</h3>
+<p class="font-body-md text-on-surface-variant">Aspiring to design large-scale distributed systems that power global platforms, focusing on scalability and robust architecture.</p>
+</div>
+<div class="glass-card p-10 rounded-2xl border-t-2 border-secondary">
+<span class="material-symbols-outlined text-5xl text-secondary mb-6">psychology</span>
+<h3 class="font-h3 text-h3 text-2xl mb-4">AI Research</h3>
+<p class="font-body-md text-on-surface-variant">Aiming to contribute to the field of Machine Learning and Deep Learning, building ethical AI models that solve human challenges.</p>
+</div>
+<div class="glass-card p-10 rounded-2xl border-t-2 border-tertiary">
+<span class="material-symbols-outlined text-5xl text-tertiary mb-6">public</span>
+<h3 class="font-h3 text-h3 text-2xl mb-4">Social Innovation</h3>
+<p class="font-body-md text-on-surface-variant">Committed to using technology as a catalyst for social good, creating open-source tools that empower underserved communities.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Contact Section -->
+<section class="py-32" id="contact">
+<div class="container max-w-container-max mx-auto px-gutter">
+<div class="glass-card rounded-3xl overflow-hidden grid grid-cols-1 md:grid-cols-2">
+<div class="p-12 md:p-20 bg-primary-container text-on-primary">
+<h2 class="font-h2 text-h2 mb-8">Let's build something epic.</h2>
+<p class="font-body-lg text-body-lg mb-12 opacity-90">Open for collaboration, academic projects, or just a coffee chat about tech.</p>
+<div class="space-y-6">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-3xl">mail</span>
+<span class="font-body-md">hello@sahilmore.dev</span>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-3xl">pin_drop</span>
+<span class="font-body-md">Mumbai, India</span>
+</div>
+</div>
+<div class="flex gap-6 mt-16">
+
+    <!-- LinkedIn -->
+    <a class="w-12 h-12 rounded-full border border-on-primary flex items-center justify-center hover:bg-on-primary hover:text-primary-container transition-all"
+       href="https://www.linkedin.com/in/sahil-more-35684638a"
+       target="_blank">
+
+        <svg class="w-6 h-6 fill-current text-on-primary"
+             viewBox="0 0 24 24"
+             xmlns="http://www.w3.org/2000/svg">
+
+            <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"></path>
+
+        </svg>
+    </a>
+
+    <!-- GitHub -->
+    <a class="w-12 h-12 rounded-full border border-on-primary flex items-center justify-center hover:bg-on-primary hover:text-primary-container transition-all"
+       href="https://github.com/moresahil080-cmd"
+       target="_blank">
+
+        <svg class="w-6 h-6 fill-current text-on-primary"
+             viewBox="0 0 24 24"
+             xmlns="http://www.w3.org/2000/svg">
+
+            <path d="M12 .297c-6.63 0-12 5.373-12 12
+                     0 5.303 3.438 9.8 8.205 11.385
+                     .6.113.82-.258.82-.577
+                     0-.285-.01-1.04-.015-2.04
+                     -3.338.724-4.042-1.61-4.042-1.61
+                     C4.422 18.07 3.633 17.7 3.633 17.7
+                     c-1.087-.744.084-.729.084-.729
+                     1.205.084 1.838 1.236 1.838 1.236
+                     1.07 1.835 2.809 1.305 3.495.998
+                     .108-.776.417-1.305.76-1.605
+                     -2.665-.3-5.466-1.332-5.466-5.93
+                     0-1.31.465-2.38 1.235-3.22
+                     -.135-.303-.54-1.523.105-3.176
+                     0 0 1.005-.322 3.3 1.23
+                     .96-.267 1.98-.399 3-.405
+                     1.02.006 2.04.138 3 .405
+                     2.28-1.552 3.285-1.23 3.285-1.23
+                     .645 1.653.24 2.873.12 3.176
+                     .765.84 1.23 1.91 1.23 3.22
+                     0 4.61-2.805 5.625-5.475 5.92
+                     .42.36.81 1.096.81 2.22
+                     0 1.606-.015 2.896-.015 3.286
+                     0 .315.21.69.825.57
+                     C20.565 22.092 24 17.592 24 12.297
+                     c0-6.627-5.373-12-12-12"></path>
+
+        </svg>
+    </a>
+
+</div>
+</div>
+<div class="p-12 md:p-20">
+<form class="space-y-6">
+<div>
+<label class="font-label-caps text-label-caps block mb-2 opacity-70">FULL NAME</label>
+<input class="w-full bg-surface-variant border-none rounded-lg p-4 focus:ring-2 focus:ring-primary text-on-surface" placeholder="Your Name" type="text"/>
+</div>
+<div>
+<label class="font-label-caps text-label-caps block mb-2 opacity-70">EMAIL ADDRESS</label>
+<input class="w-full bg-surface-variant border-none rounded-lg p-4 focus:ring-2 focus:ring-primary text-on-surface" placeholder="you@example.com" type="email"/>
+</div>
+<div>
+<label class="font-label-caps text-label-caps block mb-2 opacity-70">MESSAGE</label>
+<textarea class="w-full bg-surface-variant border-none rounded-lg p-4 focus:ring-2 focus:ring-primary text-on-surface" placeholder="How can I help you?" rows="4"></textarea>
+</div>
+<button class="w-full bg-primary-container text-on-primary-container font-label-caps text-label-caps py-4 rounded-lg hover:scale-[1.02] transition-all">
+                                SEND MESSAGE
+                            </button>
+</form>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-lowest w-full py-12 px-gutter border-t border-outline-variant/20">
+<div class="flex flex-col md:flex-row justify-between items-center max-w-container-max mx-auto gap-4">
+<div class="font-label-caps text-label-caps text-on-surface-variant">SAHIL MORE</div>
+<div class="copyright_text font-body-md text-body-md text-secondary">© 2024 Sahil More • Engineering the Future</div>
+<div class="flex gap-8">
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary-container transition-colors" href="https://github.com/moresahil080-cmd" target="_blank">GitHub</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary-container transition-colors" href="https://www.linkedin.com/in/sahil-more-35684638a" target="_blank">LinkedIn</a>
+</div>
+</div>
+</footer>
+</body></html>
